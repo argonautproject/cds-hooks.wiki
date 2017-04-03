@@ -1,6 +1,12 @@
-### Proposed Plan for CDS Hooks
+# Welcome to the Argonaut CDS-Hooks Wiki
 
-For Background see [this presentation](https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/Remote_Decision_Support_with_CDS_Hooks_-_HSPC_HIT_Developers_Conference.pdf) by Kevin Shekleton
+### Background
+
+See [this presentation](https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/Remote_Decision_Support_with_CDS_Hooks_-_HSPC_HIT_Developers_Conference.pdf) by Kevin Shekleton
+
+For current documentation on CDS Hooks see the project [web-site](http://cds-hooks.org/)
+
+### Proposed Plan for CDS Hooks
 
 *3 Phases*
 
