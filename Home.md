@@ -1,6 +1,6 @@
 ### Proposed Plan for CDS Hooks
 
-For Background see [this presentation](https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/Remote_Decision_Support_with_CDS_Hooks_-_HSPC_HIT_Developers_Conference.pdf) by Kevin Shekelton
+For Background see [this presentation](https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/Remote_Decision_Support_with_CDS_Hooks_-_HSPC_HIT_Developers_Conference.pdf) by Kevin Shekleton
 
 *3 Phases*
 
