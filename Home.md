@@ -18,7 +18,7 @@ For current documentation on CDS Hooks see the project [web-site](http://cds-hoo
 
 ## Scope of Work
 
-![under construction](https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/Screen%20Shot%202017-04-03%20at%203.38.02%20PM.png)
+The Argonaut Project is a market-initiated code and documentation sprint to accelerate the market readiness of open industry FHIR-based APIs for patient- and provider-driven interoperability use cases
 
 ## Timeline
 
