@@ -1,4 +1,4 @@
-# Welcome to the [Argonaut](http://argonautwiki.hl7.org/index.php?title=Main_Page) CDS-Hooks Wiki
+# Welcome to the [Argonaut](http://argonautwiki.hl7.org/index.php?title=Main_Page) CDS Hooks Wiki
 
 Project Lead: [Micky Tripathi](mtripathi@maehc.org)
 
@@ -18,7 +18,7 @@ For current documentation on CDS Hooks see the project [web-site](http://cds-hoo
 
 ## Scope of Work
 
-Leveraging the experience of the CDS hooks community to accelerate the maturation of CDS hooks for the industry, we will develop use cases, providing specific guidance and publish an implementation guide for deploying CDS hooks.
+Leveraging the experience of the CDS Hooks community to accelerate the maturation of CDS Hooks for the industry, we will develop use cases, providing specific guidance and publish an implementation guide for deploying CDS Hooks.
 
 ## Timeline
 
@@ -26,7 +26,7 @@ Leveraging the experience of the CDS hooks community to accelerate the maturatio
 
 - Fully documented patient view hook 
 - SMART launch guide
-- Draft Argonaut CDS Hooks IG outlines how do you use CDS hooks to do a specific use case.
+- Draft Argonaut CDS Hooks IG outlines how do you use CDS Hooks to do a specific use case.
 
 **Phase 2: July --> September**
 
