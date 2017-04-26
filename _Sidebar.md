@@ -5,6 +5,6 @@
 * Contribute or log an issue to the [CDS Hooks code and documentation on Github](https://github.com/cds-hooks)
 
 ### Phases
-* Phase 1
+* [Phase 1](https://github.com/argonautproject/cds-hooks/wiki/Phase-1)
 * Phase 2
 * Future
