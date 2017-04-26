@@ -23,6 +23,7 @@ Meetings (all times America/Chicago):
 ## CDS Hooks Tooling
 * Testing harness to verify CDS Service adheres to API & phase 1 acceptance criteria
 * TODO: Ideas on how we can do this for EHRs?
+* Documentation showing progress for all participants
 
 ## EHRs
 * Capable of integrating a CDS service via its base URL
