@@ -18,3 +18,8 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 | Evinance | Travis Stenerson |travis.stenerson@evinance.com | [@travisstenerson](https://github.com/travisstenerson) | Yes| 
 | Premier Inc | Kalyani Yerra | kalyani_yerra@premierinc.com | [@kalyaniyerra](https://github.com/kalyaniyerra) | Yes |
 
+### Other Interested Parties
+
+| Organization | Name | Email | Github | Zulip | Reason for interest |
+| --- | ---- | ----- | ------ | ----- | --- |
+
