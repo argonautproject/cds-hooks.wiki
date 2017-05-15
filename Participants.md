@@ -9,6 +9,7 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 | Sequoia | Eric Heflin | eheflin at sequoiaproject dot org | n/a | Yes |
 | Allscripts | Jeff Danford | jeffrey.danford@allscripts.com | @jldanford | Yes |
 | Allscripts | Manoj Sharma | manoj.sharma2@allscripts.com | @manojhajur | Yes |
+| T-System Inc. | Chuck Feltner | cfeltner@tsystem.com | @cfeltner | Yes |
 
 ### CDS Service Participants
 
