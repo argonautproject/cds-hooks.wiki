@@ -10,8 +10,10 @@ Phase 1 kicks off in late April and runs through June.
 
 Meetings (all times America/Chicago):
 * 4/26 2-3p - Kick off
-* Week of 5/15 (date TBD)
-* ?
+* 5/15 - 2-3p - Madrdid Connectathon recap, discuss implementation guide and Security and Authorization
+* 6/1 - 3-4p
+* 6/15 - 3-4p
+* 6/29 - 3-4p 
 
 # Acceptance Criteria
 
