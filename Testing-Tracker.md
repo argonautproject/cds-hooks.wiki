@@ -8,6 +8,7 @@ Hooks:
 
 | CDS Service/<br>EHR | Evinance | Lush Group | Premier Inc |
 | --- | ---- | ----- | ------ | 
+| Example EHR | 1, 2 | 1 | 1, 2, 3 | |
 | AllScripts | | | | |
 | Cerner | | | | |
 | Epic | | | | |
