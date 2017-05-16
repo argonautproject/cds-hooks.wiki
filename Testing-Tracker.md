@@ -1,0 +1,15 @@
+This page tracks which systems, and hooks, have been tested together.
+Hooks:
+1. patient-view
+1. medication-prescribe
+1. order-review
+
+### Testing Matrix
+
+| CDS Service/<br>EHR | Evinance | Lush Group | Premier Inc |
+| --- | ---- | ----- | ------ | 
+| AllScripts | | | | |
+| Cerner | | | | |
+| Epic | | | | |
+| Sequoia | | | | |
+| T-System Inc. | | | | |
