@@ -46,7 +46,9 @@ Meeting agenda and notes are archived [here](https://github.com/argonautproject/
 
 ## Issues
 
-Issues will be listed and tracked on this Github repository site [here](https://github.com/argonautproject/cd-hooks/issues).
+Issues on the Argonaut CDS hooks efforts will be listed and tracked on this Github repository site [here](https://github.com/argonautproject/cds-hooks/issues).
+
+Broader issues on the CDS hooks initiative may be logged [here](https://github.com/cds-hooks/docs/issues)
 
 
 ### Proposed Plan for CDS Hooks
