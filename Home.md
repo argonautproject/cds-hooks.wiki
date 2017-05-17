@@ -24,7 +24,7 @@ Leveraging the experience of the CDS Hooks community to accelerate the maturatio
 
 ## Timeline
 
-**Phase 1: April --> June**
+**[Phase 1](https://github.com/argonautproject/cds-hooks/wiki/Phase-1): April --> June**
 
 - Draft Argonaut CDS Hooks Guidance outlining how systems use the patient-view hook to launch a SMART app 
 - SMART launch guide
