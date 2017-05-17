@@ -9,13 +9,13 @@ This phase builds upon past Argonaut work and introduces participants to CDS Hoo
 Phase 1 kicks off in late April and runs through June.
 
 Meetings (all times America/Chicago):
-* 4/26 2-3p - Kick off
-* 5/15 - 2-3p 
+* 4/26: 2-3 PM - Kick off
+* 5/15: 2-3 PM CDT 
   * Madrid Connectathon recap, 
   * Discuss implementation guide and Security and Authorization
-* 6/1 - 3-4p
-* 6/15 - 3-4p
-* 6/29 - 3-4p 
+* 6/1: 3 - 4 PM CDT
+* 6/15: 3 - 4 PM CDT
+* 6/29: 3 - 4 PM CDT
 
 # Acceptance Criteria
 
