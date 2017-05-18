@@ -10,7 +10,7 @@ Phase 1 kicks off in late April and runs through June.
 
 Meetings (all times America/Chicago):
 * 4/26: 2-3 PM - Kick off
-* 5/15: 2-3 PM CDT 
+* 5/18: 2-3 PM CDT 
   * Madrid Connectathon recap, 
   * Discuss implementation guide and Security and Authorization
 * 6/1: 3 - 4 PM CDT
