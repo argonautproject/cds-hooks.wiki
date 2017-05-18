@@ -10,6 +10,7 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 | Allscripts | Jeff Danford | jeffrey.danford@allscripts.com | @jldanford | Yes |
 | Allscripts | Manoj Sharma | manoj.sharma2@allscripts.com | @manojhajur | Yes |
 | T-System Inc. | Chuck Feltner | cfeltner@tsystem.com | @cfeltner | Yes |
+| AthenaHealth | Brian Doolittle | bdoolittle@athenahealth.com | @bdoolittle | yes |
 
 ### CDS Service Participants
 
