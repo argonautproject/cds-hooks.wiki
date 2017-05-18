@@ -13,11 +13,11 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 
 ### CDS Service Participants
 
-| Organization | Name | Email | Github | Zulip |
-| --- | ---- | ----- | ------ | ----- |
-| Lush Group |Nancy Lush |nancy.lush at lgisoftware dot com | n/a | |
-| Evinance | Travis Stenerson |travis.stenerson@evinance.com | [@travisstenerson](https://github.com/travisstenerson) | Yes| 
-| Premier Inc | Kalyani Yerra | kalyani_yerra@premierinc.com | [@kalyaniyerra](https://github.com/kalyaniyerra) | Yes |
+| Organization | Name | Email | Github | Zulip | Base URL
+| --- | ---- | ----- | ------ | ----- | ---- |
+| Lush Group |Nancy Lush |nancy.lush at lgisoftware dot com | n/a | | |
+| Evinance | Travis Stenerson |travis.stenerson@evinance.com | [@travisstenerson](https://github.com/travisstenerson) | Yes| |
+| Premier Inc | Kalyani Yerra | kalyani_yerra@premierinc.com | [@kalyaniyerra](https://github.com/kalyaniyerra) | Yes | |
 
 ### Other Interested Parties
 
