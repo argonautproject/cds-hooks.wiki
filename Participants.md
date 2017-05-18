@@ -26,3 +26,4 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 | --- | ---- | ----- | ------ | ----- | --- |
 | Openwork Systems | Steven Hardy | steven.hardy@openwork.com | n/a | | Observer |
 | HSPC | Travis Cummings | travis@isalussolutions.com | [@travistcummings](https://github.com/travistcummings) | Yes | HSPC Sandbox |
+| Hausam Consulting LLC | Rob Hausam | rob@hausamconsulting.com | n/a | Yes | Co-chair Vocab and OO, FHIR Core Team, interested in CDS in FHIR |
