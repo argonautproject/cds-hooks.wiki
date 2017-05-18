@@ -25,4 +25,4 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 | Organization | Name | Email | Github | Zulip | Reason for interest |
 | --- | ---- | ----- | ------ | ----- | --- |
 | Openwork Systems | Steven Hardy | steven.hardy@openwork.com | n/a | | Observer |
-
+| HSPC | Travis Cummings | travis@isalussolutions.com | [@travistcummings](https://github.com/travistcummings) | | HSPC Sandbox |
