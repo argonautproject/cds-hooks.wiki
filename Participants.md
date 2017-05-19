@@ -21,6 +21,7 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 | Premier Inc | Kalyani Yerra | kalyani_yerra@premierinc.com | [@kalyaniyerra](https://github.com/kalyaniyerra) | Yes | |
 | HSPC | Travis Cummings | travis@isalussolutions.com | [@travistcummings](https://github.com/travistcummings) | Yes | https://apps.hspconsortium.org/hspc-bilirubin-cdshooks |
 | Surescripts | Todd Anderson | todd.anderson@surescripts.com |  |  | Soon |
+| Stanson Health | Rob Sax | robert.sax@stansonhealth.com | [@robs16](https://github.com/robs16) | Yes | |
 ### Other Interested Parties
 
 | Organization | Name | Email | Github | Zulip | Reason for interest |
