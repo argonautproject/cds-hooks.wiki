@@ -20,7 +20,7 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 | Evinance | Travis Stenerson |travis.stenerson@evinance.com | [@travisstenerson](https://github.com/travisstenerson) | Yes| |
 | Premier Inc | Kalyani Yerra | kalyani_yerra@premierinc.com | [@kalyaniyerra](https://github.com/kalyaniyerra) | Yes | |
 | HSPC | Travis Cummings | travis@isalussolutions.com | [@travistcummings](https://github.com/travistcummings) | Yes | https://apps.hspconsortium.org/hspc-bilirubin-cdshooks |
-
+| Surescripts | Todd Anderson | todd.anderson@surescripts.com |  |  | Soon |
 ### Other Interested Parties
 
 | Organization | Name | Email | Github | Zulip | Reason for interest |
