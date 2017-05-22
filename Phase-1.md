@@ -19,7 +19,8 @@ Meetings (all times America/Chicago):
 
 # Acceptance Criteria
 
-## CDS Hooks API & Documentation
+## CDS Hooks API & Documentation 
+<!-- [CDS Hooks API & Documentation](https://github.com/argonautproject/cds-hooks/wiki/Introduction-to-CDS-Hooks-and-the-patient-view-hook) -->
 * `patient-view` hook is fully documented
 * SMART app links in a CDS card are fully documented
 * All other supporting documentation around this use case
