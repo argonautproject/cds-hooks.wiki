@@ -35,8 +35,6 @@ The [Argonaut Project](http://argonautwiki.hl7.org/index.php?title=Main_Page) is
       ]
     }
  
-
-
  
  ### Returns Cards
  * supports service response
@@ -45,5 +43,12 @@ The [Argonaut Project](http://argonautwiki.hl7.org/index.php?title=Main_Page) is
  * 
 
 ## Building an EHR Service
+
+Calling discovery endpoint - call infrequently and cache results.
+
+...will be a lot more work here on security. 
+
+
+[review cds-hooks](http://cds-hooks.org/#calling-a-cds-service)
 
 ## patient-view hook
