@@ -4,7 +4,7 @@
 
 A CDS hooks scenario typically includes two main actors: EHR FHIR Server, and a CDS Service.
 
-INSERT PICTURE
+![patient-view hook launch sequence](https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/patient-view-hook-launch.png)
 
 
 This tutorial will define each of the actors and provide details for implementing the `patient-view` hook.
