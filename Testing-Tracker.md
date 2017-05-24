@@ -8,7 +8,7 @@ Hooks:
 
 | CDS Service/<br>EHR | Evinance | Lush Group | Premier Inc |
 | --- | ---- | ----- | ------ | 
-| demo.cds-hooks.org | 1, 2 | 1 | 1, 2, 3 | |
+| [CDS Hooks sandbox](http://demo.cds-hooks.org/) | 1, 2 | 1 | 1, 2, 3 | |
 | AllScripts | | | | |
 | Cerner | | | | |
 | Epic | | | | |
