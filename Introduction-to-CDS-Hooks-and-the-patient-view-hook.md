@@ -6,7 +6,7 @@ A CDS hooks scenario typically includes two main actors: EHR FHIR Server, and a 
 
 ![patient-view hook launch sequence](https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/patient-view-hook-launch.png)
 
-From the returned **CDS card** the EHR may launch the SMART app following the guidance from [SMART](http://docs.smarthealthit.org/authorization/)
+From the returned **CDS card** the EHR may launch the SMART app following the guidance from [SMART on FHIR].(http://docs.smarthealthit.org/authorization/)
 
 This tutorial will define each of the actors and provide details for implementing the `patient-view` hook.
 
