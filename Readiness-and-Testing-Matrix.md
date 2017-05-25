@@ -1,3 +1,5 @@
+This wiki page tracks the status of the Argonaut CDS hooks participants. Steps are listed for both CDS service providers and EHR platforms to prepare their systems. Once a system is ready, they may test with a partner and update the texting matrix. 
+
 ## CDS Service Readiness
 This matrix tracks the steps a CDS Service must complete prior to testing with an EHR service provider:
 
@@ -19,15 +21,11 @@ This matrix tracks the steps an EHR platform must complete prior to testing with
 | T-System Inc. | | | | | | | 
 
 ## Testing Matrix
-This matrix tracks which systems, and hooks, have been tested together.
-Hooks:
-1. patient-view
-1. medication-prescribe
-1. order-review
+This matrix tracks which systems have tested the `patient-view` hook together:
 
 | CDS Service/<br>EHR | Evinance | Lush Group | Premier Inc |
 | --- | ---- | ----- | ------ | 
-| [CDS Hooks sandbox](http://demo.cds-hooks.org/) | 1, 2 | 1 | 1, 2, 3 | |
+| [CDS Hooks sandbox](http://demo.cds-hooks.org/) | X | X | X | X |
 | AllScripts | | | | |
 | Cerner | | | | |
 | Epic | | | | |
