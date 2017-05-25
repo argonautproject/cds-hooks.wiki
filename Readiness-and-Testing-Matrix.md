@@ -1,5 +1,5 @@
 ## CDS Service Readiness
-This Matrix tracks the steps a CDS Service must complete prior to testing with an EHR service provider"
+This matrix tracks the steps a CDS Service must complete prior to testing with an EHR service provider:
 
 | Steps/<br>CDS Service | Discovery created | Discovery published in wiki | Service created | Service tested with [sandbox](https://demo.cds-hooks.org/) | SMART app created <br> (or [borrowed](https://apps.smarthealthit.org/apps/pricing/open-source)) | Service + SMART app tested with an EHR |
 | --- | ---- |  ---- |  ---- | ---- | ---- | ---- |
@@ -7,11 +7,16 @@ This Matrix tracks the steps a CDS Service must complete prior to testing with a
 | Lush Group  | | | | | | | 
 | Premier Inc | | | | | | | 
 
-
-
 ## EHR Service Readiness
+This matrix tracks the steps an EHR platform must complete prior to testing with a CDS service provider:
 
-
+| Steps/<br>EHR platform | Calls discovery endpoint | Invoke service on patient-view  | Support for FHIR resources on request | Exposed non-secured FHIR server | Render card | Launch SMART app | Tested with external CDS service |
+| --- | ---- |  ---- |  ---- | ---- | ---- | ---- | ---- |
+| AllScripts | | | | | | | 
+| Cerner | | | | | | | 
+| Epic | | | | | | | 
+| Sequoia | | | | | | | 
+| T-System Inc. | | | | | | | 
 
 ## Testing Matrix
 This matrix tracks which systems, and hooks, have been tested together.
