@@ -5,7 +5,7 @@ This matrix tracks the steps a CDS Service must complete prior to testing with a
 
 | Steps/<br>CDS Service | Discovery created | Discovery published in wiki | Service created | Service tested with [sandbox](https://demo.cds-hooks.org/) | SMART app created <br> (or [borrowed](https://apps.smarthealthit.org/apps/pricing/open-source)) | Service + SMART app tested with an EHR |
 | --- | ---- |  ---- |  ---- | ---- | ---- | ---- |
-| Evinance | 1, 2 | | | | | 
+| Evinance | X | | | | | 
 | Lush Group  | | | | | | | 
 | Premier Inc | | | | | | | 
 
