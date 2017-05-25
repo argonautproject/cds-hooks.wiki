@@ -1,4 +1,4 @@
-This wiki page tracks the status of the Argonaut CDS hooks participants. Steps are listed for both CDS service providers and EHR platforms to prepare their systems. Once a system is ready, they may test with a partner and update the texting matrix. 
+This wiki page tracks the status of the Argonaut CDS hooks participants. Steps are listed for both [CDS service](https://github.com/argonautproject/cds-hooks/wiki/Readiness-and-Testing-Matrix#cds-service-readiness) providers and [EHR platforms](https://github.com/argonautproject/cds-hooks/wiki/Readiness-and-Testing-Matrix#ehr-service-readiness) to prepare their systems. Once a system is ready, they may test with a partner and update the [texting matrix](https://github.com/argonautproject/cds-hooks/wiki/Readiness-and-Testing-Matrix#testing-matrix). 
 
 ## CDS Service Readiness
 This matrix tracks the steps a CDS Service must complete prior to testing with an EHR service provider:
