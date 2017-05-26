@@ -15,10 +15,15 @@ This tutorial will define each of the actors and provide details for implementin
 The [Argonaut Project](http://argonautwiki.hl7.org/index.php?title=Main_Page) is accelerating the adoption of open interoperability standards and selected CDS Hooks. The Argonauts will develop a detailed -->
 
 ## Building a CDS Service
- A CDS service is an external service that responds to EHR requests through cards. There are several steps to setting of A CDS service including: Endpoint for discovery, Acquiring additional data, CDS Service Response,...detail list of CDS Service functions
+A CDS service is an external service that responds to EHR requests through cards. There are several steps to setting up a CDS service: 
+1. Create an endpoint for discovery
+1. Develop a service
+1. Test service with a [sandbox](https://demo.cds-hooks.org)
+1. Create a SMART app (or [borrowed](https://apps.smarthealthit.org/apps/pricing/open-source))
+1. Test service + SMART app with an EHR
 
  ### Endpoint for discovery
-   The CDS service must provide stable endpoint for the EHR to discover the available services. A service endoint that supports the `patient-view` hook may return:
+The CDS service must provide a stable endpoint for the EHR to discover the available services. A system must expose their services at `{baseUrl}/cds-services`. A service endpoint that supports the `patient-view` hook may return:
 
     {
       "services": [
@@ -34,12 +39,15 @@ The [Argonaut Project](http://argonautwiki.hl7.org/index.php?title=Main_Page) is
       ]
     }
  
+After you have created your open end point, make sure to publish HERE (Kevin - do we have generic place also?)
+
  
- ### Returns Cards
- * supports service response
- * provides cards
- * Examples
- * 
+ ### Develop a service
+ * What is the killer service you will  build?
+ 
+ ### Test service with a [sandbox](https://demo.cds-hooks.org)
+ * No development is done until you have tested with the publicly available sandbox.
+
 
 ## Building an EHR Service
 
