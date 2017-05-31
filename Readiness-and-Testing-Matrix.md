@@ -18,7 +18,7 @@ This matrix tracks the steps an EHR platform must complete prior to testing with
 | Cerner | | | | | | | 
 | Epic | | | | | | | 
 | Sequoia | | | | | | | 
-| T-System Inc. | | | | | | | 
+| T-System Inc. | X | X | X | X | X |  | X |
 
 ## Testing Matrix
 This matrix tracks which systems have tested the `patient-view` hook together:
