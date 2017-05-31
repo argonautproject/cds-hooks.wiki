@@ -47,7 +47,7 @@ After you have created your open end point, make sure to publish in the [partici
 With a stable open end point available it's time to complete development of a service. A CDS service could provide **information**, a **suggestion**, or a **SMART app** link. The focus of the Argonaut CDS hooks effort is a `patient-view` hook launching a SMART app so this guide will focus on the SMART app link.
 
 <!-- Kevin - http://cds-hooks.org/#cds-service-response appears that SMART App is just a links, want to confirm before publishing -->
-(Add guidance an example card with SMART App)
+**(Add guidance and example card with SMART App link)**
 
  
 ### Test service with a sandbox
