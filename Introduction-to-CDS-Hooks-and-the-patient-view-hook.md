@@ -41,7 +41,7 @@ The CDS service must provide a stable endpoint for the EHR to discover the avail
 
 The attributes available to describe a CDS services is documented in the [CDS hooks specification](http://cds-hooks.org/#discovery).
 
-After you have created your open end point, make sure to publish HERE (Kevin - do we have generic place also?)
+After you have created your open end point, make sure to publish in the [participant matrix](https://github.com/argonautproject/cds-hooks/wiki/Participants) <!-- Kevin - do we have generic place also? -->
  
  ### Develop a service
 With a stable open end point available it's time to complete development of a service. A CDS service could provide **information**, a **suggestion**, or a **SMART app** link. The focus of the Argonaut CDS hooks effort is a `patient-view` hook launching a SMART app so this guide will focus on the SMART app link.
@@ -50,8 +50,15 @@ With a stable open end point available it's time to complete development of a se
 (Add guidance an example card with SMART App)
 
  
-### Test service with a [sandbox](https://demo.cds-hooks.org)
-o development is done until you have tested with the publicly available sandbox.
+### Test service with a sandbox
+The CDS hooks initiative provides a publicly available [sandbox](https://demo.cds-hooks.org) to test your service. 
+
+Select the configure hooks:<br>
+<img src="https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/demo_configure_hooks.png" width="300">
+
+<!-- Kevin, are we sure the quick add works -->
+Delete the existing hooks, and then do a quick add with a reference to your CDS service:<br>
+<img src="https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/demo_quick_add.png" width="300">
 
 
 ## Building an EHR Service
