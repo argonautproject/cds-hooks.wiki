@@ -56,18 +56,24 @@ The CDS hooks initiative provides a publicly available [sandbox](https://demo.cd
 Select the configure hooks:<br>
 <img src="https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/demo_configure_hooks.png" width="300">
 
-<!-- Kevin, are we sure the quick add works -->
+
 Delete the existing hooks, and then do a quick add with a reference to your CDS service:<br>
 <img src="https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/demo_quick_add.png" width="300">
 
+<!-- Kevin, have you tested the quick add? -->
 After testing with the sandbox, you are ready to connect with an EHR service.
 
 ## Building an EHR Service
-
-Calling discovery endpoint - call infrequently and cache results.
+Build out following sections:
+1. Calls discovery endpoint (Calling discovery endpoint - call infrequently and cache results.?)
+1. Invoke service on patient-view 
+1. Support for FHIR resources on request (context or pre-fetch)
+1. Exposed non-secured FHIR server
+1. Render card
+1. Launch SMART app 
+1. Tested with external CDS service
 
 ...will be a lot more work here on security. 
-
 
 [review cds-hooks](http://cds-hooks.org/#calling-a-cds-service)
 
