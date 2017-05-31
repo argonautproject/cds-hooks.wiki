@@ -60,6 +60,7 @@ Select the configure hooks:<br>
 Delete the existing hooks, and then do a quick add with a reference to your CDS service:<br>
 <img src="https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/demo_quick_add.png" width="300">
 
+After testing with the sandbox, you are ready to connect with an EHR service.
 
 ## Building an EHR Service
 
