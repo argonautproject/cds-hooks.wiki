@@ -16,7 +16,7 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 
 | Organization | Name | Email | Github | Zulip | Base URL
 | --- | ---- | ----- | ------ | ----- | ---- |
-| Lush Group |Nancy Lush |nancy.lush@lgisoftware.com | [@nlush] (https://github.com/nlush) | | |
+| Lush Group |Nancy Lush |nancy.lush@lgisoftware.com | [@nlush] | | |
 | Evinance | Travis Stenerson |travis.stenerson@evinance.com | [@travisstenerson](https://github.com/travisstenerson) | Yes| |
 | Premier Inc | Kalyani Yerra | kalyani_yerra@premierinc.com | [@kalyaniyerra](https://github.com/kalyaniyerra) | Yes | http://premiercdsapps-env.us-east-1.elasticbeanstalk.com/CDS_Hooks/cds-services|
 | HSPC | Travis Cummings | travis@isalussolutions.com | [@travistcummings](https://github.com/travistcummings) | Yes | https://apps.hspconsortium.org/hspc-bilirubin-cdshooks |
