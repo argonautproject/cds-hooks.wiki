@@ -16,7 +16,7 @@ This matrix tracks the steps an EHR platform must complete prior to testing with
 | --- | ---- |  ---- |  ---- | ---- | ---- | ---- | ---- |
 | AllScripts | | | | | | | 
 | Cerner | X | X | X | X | X | X | 
-| Epic | | | | | | | 
+| Epic | |X | |X |X |X |X 
 | Sequoia | | | | | | | 
 | T-System Inc. | X | X | X | X | X |  | X |
 
