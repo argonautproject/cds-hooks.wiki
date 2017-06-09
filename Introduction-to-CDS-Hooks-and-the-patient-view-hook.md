@@ -1,6 +1,6 @@
 # Overview 
 
-[CDS hooks](http://cds-hooks.org/#overview) is a vendor agnostic remote decision support specification. The specification defines a series of 'hooks' which provide information, or access to a SMART application, within a user's standard workflow.
+[CDS hooks](http://cds-hooks.org/#overview) is a vendor agnostic remote decision support specification. The specification defines a series of 'hooks' which provide information, or access to a SMART application, within a user's standard workflow. 
 
 A CDS hooks scenario typically includes two main actors: EHR FHIR Server, and a CDS Service. Below is an example interaction for the `patient-view` hook.
 
@@ -8,7 +8,7 @@ A CDS hooks scenario typically includes two main actors: EHR FHIR Server, and a 
 
 From the returned **CDS card** the EHR may launch the SMART app following the guidance from [SMART on FHIR](http://docs.smarthealthit.org/authorization/).
 
-This tutorial will define each of the actors and provide details for implementing the `patient-view` hook.
+This tutorial will define each of the actors and provide details for implementing the `patient-view` hook. Any terms that require a more detailed explanation are included in the [Glossary](https://github.com/argonautproject/cds-hooks/wiki/Introduction-to-CDS-Hooks-and-the-patient-view-hook#building-a-cds-service).
 
 <!-- CDS hooks is an open source (Apache) initiative launched by the [SMART](https://smarthealthit.org/) team.
 
@@ -78,3 +78,6 @@ Build out following sections:
 [review cds-hooks](http://cds-hooks.org/#calling-a-cds-service)
 
 ## patient-view hook
+
+# Glossary
+hook
