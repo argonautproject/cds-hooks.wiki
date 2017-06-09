@@ -48,8 +48,9 @@ With a stable open end point available it's time to complete development of a se
 
 <!-- Kevin - http://cds-hooks.org/#cds-service-response appears that SMART App is just a link, want to confirm before publishing -->
 **(Add guidance and example card with SMART App link)**
+### Create a SMART App
+You may already have created a SMART app prior to this step, but just in case this is a reminder. The SMART app is launched from the link returned in your service. If you want to borrow a SMART app, check out the [app galleryborrowed](https://apps.smarthealthit.org/apps/pricing/open-source).
 
- 
 ### Test service with a sandbox
 The CDS hooks initiative provides a publicly available [sandbox](https://demo.cds-hooks.org) to test your service. 
 
