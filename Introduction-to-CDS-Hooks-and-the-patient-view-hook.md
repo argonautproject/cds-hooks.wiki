@@ -41,12 +41,12 @@ The CDS service must provide a stable endpoint for the EHR to discover the avail
 
 The attributes available to describe a CDS services is documented in the [CDS hooks specification](http://cds-hooks.org/#discovery).
 
-After you have created your open end point, make sure to publish in the [participant matrix](https://github.com/argonautproject/cds-hooks/wiki/Participants) <!-- Kevin - do we have generic place also? -->
+After you have created your open end point, make sure to publish in the [participant matrix](https://github.com/argonautproject/cds-hooks/wiki/Participants) <!-- Kevin - do we have generic place also? google sheet for connectathons, see https://groups.google.com/forum/#!topic/cds-hooks/2wcQOzcP7PM-->
  
  ### Develop a service
 With a stable open end point available it's time to complete development of a service. A CDS service could provide **information**, a **suggestion**, or a **SMART app** link. The focus of the Argonaut CDS hooks effort is a `patient-view` hook launching a SMART app so this guide will focus on the SMART app link.
 
-<!-- Kevin - http://cds-hooks.org/#cds-service-response appears that SMART App is just a link, want to confirm before publishing -->
+<!-- Kevin - http://cds-hooks.org/#cds-service-response appears that SMART App is just a link with type is smart and URL is launch URL for smart app -->
 **(Add guidance and example card with SMART App link)**
 ### Create a SMART App
 You may already have created a SMART app prior to this step, but just in case this is a reminder. The SMART app is launched from the link returned in your service. If you want to borrow a SMART app, check out the [app gallery](https://apps.smarthealthit.org/apps/pricing/open-source).
@@ -61,7 +61,7 @@ Select the configure hooks:<br>
 Delete the existing hooks, and then do a quick add with a reference to your CDS service:<br>
 <img src="https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/demo_quick_add.png" width="300">
 
-<!-- Kevin, have you tested the quick add? -->
+<!-- Kevin, have you tested the quick add? need to not have http://hooks.fhir.me:8082/-->
 After testing with the sandbox, you are ready to connect with an EHR service.
 
 ## Building an EHR Service
@@ -82,7 +82,7 @@ Build out following sections:
 * Discuss idea of a Business Analyst setting up prior, or real-time check
 
 ### Invoke service on patient-view 
-* Isaac - what should we include here?
+* Isaac - what should we include here? //When patient chart is opened... 
 
 ### Support for FHIR resources on request or pre-fetch
 * Define pre-fetch, and give example
@@ -99,7 +99,7 @@ Example card rendered:
 
 ### Launch SMART app 
 
-For some CDS services the end step will just display the card. For the patient-view hook discussed here, we are focused on launching a SMART app. The CDS hooks guide places no additional constraints for launching a SMART app beyond those from [SMART on FHIR](http://docs.smarthealthit.org/authorization/). <--Kevin?
+For some CDS services the end step will just display the card. For the patient-view hook discussed here, we are focused on launching a SMART app. The CDS hooks guide places no additional constraints for launching a SMART app beyond those from [SMART on FHIR](http://docs.smarthealthit.org/authorization/). <--Kevin? Correct.
 
 ### Tested with external CDS service
 
@@ -108,4 +108,6 @@ No development is complete without testing with a CDS service provider. Pick one
 ## patient-view hook
 
 # Glossary
-hook
+
+hook 
+decision
