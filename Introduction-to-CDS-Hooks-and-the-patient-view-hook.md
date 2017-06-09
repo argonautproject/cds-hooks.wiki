@@ -49,7 +49,7 @@ With a stable open end point available it's time to complete development of a se
 <!-- Kevin - http://cds-hooks.org/#cds-service-response appears that SMART App is just a link, want to confirm before publishing -->
 **(Add guidance and example card with SMART App link)**
 ### Create a SMART App
-You may already have created a SMART app prior to this step, but just in case this is a reminder. The SMART app is launched from the link returned in your service. If you want to borrow a SMART app, check out the [app galleryborrowed](https://apps.smarthealthit.org/apps/pricing/open-source).
+You may already have created a SMART app prior to this step, but just in case this is a reminder. The SMART app is launched from the link returned in your service. If you want to borrow a SMART app, check out the [app gallery](https://apps.smarthealthit.org/apps/pricing/open-source).
 
 ### Test service with a sandbox
 The CDS hooks initiative provides a publicly available [sandbox](https://demo.cds-hooks.org) to test your service. 
@@ -77,6 +77,33 @@ Build out following sections:
 ...will be a lot more work here on security. 
 
 [review cds-hooks](http://cds-hooks.org/#calling-a-cds-service)
+### Calls discovery endpoint 
+* Develop diagram
+* Discuss idea of a Business Analyst setting up prior, or real-time check
+
+### Invoke service on patient-view 
+* Isaac - what should we include here?
+
+### Support for FHIR resources on request or pre-fetch
+* Define pre-fetch, and give example
+* Give examples on why to get additional information, include sample queries
+
+### Exposed non-secured FHIR server
+A non secured FHIR server is important to support testing with the CDS service. When the CDS hooks service is moved to production the system is expected to follow the guidelines in  (insert link to security/authorization document)
+
+### Render card
+The CDS service will provide a response in the form a of a 'card'. Your EHR needs to be able to display the card.
+
+Example card JSON:
+Example card rendered:
+
+### Launch SMART app 
+
+For some CDS services the end step will just display the card. For the patient-view hook discussed here, we are focused on launching a SMART app. The CDS hooks guide places no additional constraints for launching a SMART app beyond those from [SMART on FHIR](http://docs.smarthealthit.org/authorization/). <--Kevin?
+
+### Tested with external CDS service
+
+No development is complete without testing with a CDS service provider. Pick one from the [participants list](https://github.com/argonautproject/cds-hooks/wiki/Participants#cds-service-participants) and test away. When complete make sure to update the [testing matrix](https://github.com/argonautproject/cds-hooks/wiki/Readiness-and-Testing-Matrix).
 
 ## patient-view hook
 
