@@ -7,16 +7,16 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 | Cerner | Kevin Shekleton | kshekleton@cerner.com | [@kpshek](https://github.com/kpshek) | Yes |
 | Epic | Isaac Vetter | isaac@epic.com | [@isaacvetter](https://github.com/isaacvetter) | Yes |
 | Sequoia | Eric Heflin | eheflin at sequoiaproject dot org | n/a | Yes |
-| Allscripts | Jeff Danford | jeffrey.danford@allscripts.com | @jldanford | Yes |
-| Allscripts | Manoj Sharma | manoj.sharma2@allscripts.com | @manojhajur | Yes |
-| T-System Inc. | Chuck Feltner | cfeltner@tsystem.com | @cfeltner | Yes |
-| AthenaHealth | Brian Doolittle | bdoolittle@athenahealth.com | @bdoolittle | yes |
+| Allscripts | Jeff Danford | jeffrey.danford@allscripts.com | [@jldanford](https://github.com/jldanford) | Yes |
+| Allscripts | Manoj Sharma | manoj.sharma2@allscripts.com | [@manojhajur](https://github.com/manojhajur) | Yes |
+| T-System Inc. | Chuck Feltner | cfeltner@tsystem.com | [@cfeltner](https://github.com/cfeltner) | Yes |
+| AthenaHealth | Brian Doolittle | bdoolittle@athenahealth.com | [@bdoolittle](https://github.com/bdoolittle) | yes |
 
 ### CDS Service Participants
 
 | Organization | Name | Email | Github | Zulip | Base URL
 | --- | ---- | ----- | ------ | ----- | ---- |
-| Lush Group |Nancy Lush |nancy.lush@lgisoftware.com | @nlush | | |
+| Lush Group |Nancy Lush |nancy.lush@lgisoftware.com | [@nlush](https://github.com/nlush) | | |
 | Evinance | Travis Stenerson |travis.stenerson@evinance.com | [@travisstenerson](https://github.com/travisstenerson) | Yes| |
 | Premier Inc | Kalyani Yerra | kalyani_yerra@premierinc.com | [@kalyaniyerra](https://github.com/kalyaniyerra) | Yes | http://premiercdsapps-env.us-east-1.elasticbeanstalk.com/CDS_Hooks/cds-services|
 | HSPC | Travis Cummings | travis@isalussolutions.com | [@travistcummings](https://github.com/travistcummings) | Yes | https://apps.hspconsortium.org/hspc-bilirubin-cdshooks |
@@ -26,8 +26,8 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 
 | Organization | Name | Email | Github | Zulip | Reason for interest |
 | --- | ---- | ----- | ------ | ----- | --- |
-| Harvard Medical School / Verily | Josh Mandel | jmandel@gmail.com | jmandel@gmail.com | | CDS Hooks design |
+| Harvard Medical School / Verily | Josh Mandel | jmandel@gmail.com | [@jmandel](https://github.com/jmandel) | | CDS Hooks design |
 | Openwork Systems | Steven Hardy | steven.hardy@openwork.com | n/a | | Observer |
 | HSPC | Travis Cummings | travis@isalussolutions.com | [@travistcummings](https://github.com/travistcummings) | Yes | HSPC Sandbox |
 | Hausam Consulting LLC | Rob Hausam | rob@hausamconsulting.com | n/a | Yes | Co-chair Vocab and OO, FHIR Core Team, interested in CDS in FHIR |
-| River Rock / Argonaut | Brett Marquard | brett@riverrockassociates.com | brettmarquard | Yes | Broad scale deployment of CDS Hooks |
+| River Rock / Argonaut | Brett Marquard | brett@riverrockassociates.com | [@brettmarquard](https://github.com/brettmarquard) | Yes | Broad scale deployment of CDS Hooks |
