@@ -32,4 +32,4 @@ This matrix tracks which systems have tested the `patient-view` hook together:
 | Cerner | | | | | |
 | Epic | | | | | |
 | Sequoia | | | | | |
-| T-System Inc. | | | | X | X |
+| T-System Inc. | | | X | X |  |
