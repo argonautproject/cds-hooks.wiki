@@ -14,7 +14,7 @@ This matrix tracks the steps an EHR platform must complete prior to testing with
 
 | Steps/<br>EHR platform | Calls discovery endpoint | Invoke service on patient-view  | Support for FHIR resources on request | Exposed non-secured FHIR server | Render card | Launch SMART app | Tested with external CDS service |
 | --- | ---- |  ---- |  ---- | ---- | ---- | ---- | ---- |
-| AllScripts | | | | | | | 
+| Allscripts | | | | | | | 
 | Athenahealth | | | | | X | | |
 | Cerner | X | X | X | X | X | X | X |
 | Epic prototype | |X |X |X |X |X |X 
@@ -27,7 +27,7 @@ This matrix tracks which systems have tested the `patient-view` hook together:
 | CDS Service/<br>EHR | Evinance | Lush Group | Premier Inc |
 | --- | ---- | ----- | ------ | 
 | [CDS Hooks sandbox](http://demo.cds-hooks.org/) | X | X | X | X |
-| AllScripts | | | | |
+| Allscripts | | | | |
 | Athenahealth | | | | |
 | Cerner | | | | |
 | Epic | | | | |
