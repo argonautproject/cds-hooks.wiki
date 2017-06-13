@@ -24,12 +24,12 @@ This matrix tracks the steps an EHR platform must complete prior to testing with
 ## Testing Matrix
 This matrix tracks which systems have tested the `patient-view` hook together:
 
-| CDS Service/<br>EHR | Evinance | Lush Group | Premier Inc |
-| --- | ---- | ----- | ------ | 
-| [CDS Hooks sandbox](http://demo.cds-hooks.org/) | X | X | X | X |
-| Allscripts | | | | |
-| Athenahealth | | | | |
-| Cerner | | | | |
-| Epic | | | | |
-| Sequoia | | | | |
-| T-System Inc. | | | | |
+| CDS Service/<br>EHR | Evinance | Lush Group | Premier Inc | HSPC |
+| --- | ---- | ----- | ------ | ---- |
+| [CDS Hooks sandbox](http://demo.cds-hooks.org/) | X | X | X | X | |
+| Allscripts | | | | | |
+| Athenahealth | | | | | |
+| Cerner | | | | | |
+| Epic | | | | | |
+| Sequoia | | | | | |
+| T-System Inc. | | | | X | X |
