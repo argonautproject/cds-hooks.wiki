@@ -23,6 +23,7 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 | Surescripts | Todd Anderson | todd.anderson@surescripts.com |  |  | Soon |
 | Stanson Health | Rob Sax | robert.sax@stansonhealth.com | [@robs16](https://github.com/robs16) | Yes | |
 | UpToDate Wolters Kluwer Health | Raj Muthukkannan | raj.muthukkannan@wolterskluwer.com | [@raj-wk](https://github.com/raj-wk) | Yes | |
+| MedAppTech | Nikolai Schwertner | nikolai@medapptech.com | [@nschwertner](https://github.com/nschwertner) | Yes | http://cds.medapptech.com |
 ### Other Interested Parties
 
 | Organization | Name | Email | Github | Zulip | Reason for interest |
@@ -32,3 +33,4 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 | HSPC | Travis Cummings | travis@isalussolutions.com | [@travistcummings](https://github.com/travistcummings) | Yes | HSPC Sandbox |
 | Hausam Consulting LLC | Rob Hausam | rob@hausamconsulting.com | n/a | Yes | Co-chair Vocab and OO, FHIR Core Team, interested in CDS in FHIR |
 | River Rock / Argonaut | Brett Marquard | brett@riverrockassociates.com | [@brettmarquard](https://github.com/brettmarquard) | Yes | Broad scale deployment of CDS Hooks |
+| MedAppTech | Nikolai Schwertner | nikolai@medapptech.com | [@nschwertner](https://github.com/nschwertner) | Yes | CDS Hooks Design |
