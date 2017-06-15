@@ -7,7 +7,7 @@ This matrix tracks the steps a CDS Service must complete prior to testing with a
 | --- | ---- |  ---- |  ---- | ---- | ---- | ---- |
 | Evinance | X | | | | | 
 | Lush Group  | X  | | | | | | 
-| Premier Inc | | | | | | | 
+| Premier Inc | X | X | X | X | Created| X | 
 
 ## EHR Service Readiness
 This matrix tracks the steps an EHR platform must complete prior to testing with a CDS service provider:
