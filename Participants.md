@@ -31,6 +31,7 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 | --- | ---- | ----- | ------ | ----- | --- |
 | Harvard Medical School / Verily | Josh Mandel | jmandel@gmail.com | [@jmandel](https://github.com/jmandel) | | CDS Hooks design |
 | Openwork Systems | Steven Hardy | steven.hardy@openwork.com | n/a | | Observer |
+| Intermountain | Scott Narus | Scott.Narus@imail.org |  | Yes | Intermountain, HSPC |
 | HSPC | Travis Cummings | travis@isalussolutions.com | [@travistcummings](https://github.com/travistcummings) | Yes | HSPC Sandbox |
 | Hausam Consulting LLC | Rob Hausam | rob@hausamconsulting.com | n/a | Yes | Co-chair Vocab and OO, FHIR Core Team, interested in CDS in FHIR |
 | River Rock / Argonaut | Brett Marquard | brett@riverrockassociates.com | [@brettmarquard](https://github.com/brettmarquard) | Yes | Broad scale deployment of CDS Hooks |
