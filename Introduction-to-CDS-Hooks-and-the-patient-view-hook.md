@@ -46,8 +46,29 @@ After you have created your open end point, make sure to publish in the [partici
  ### Develop a service
 With a stable open end point available it's time to complete development of a service. A CDS service could provide **information**, a **suggestion**, or a **SMART app** link. The focus of the Argonaut CDS hooks effort is a `patient-view` hook launching a SMART app so this guide will focus on the SMART app link.
 
-<!-- Kevin - http://cds-hooks.org/#cds-service-response appears that SMART App is just a link with type is smart and URL is launch URL for smart app -->
-**(Add guidance and example card with SMART App link)**
+A CDS `patient-view` hook could return the following card:
+
+    {
+      "cards": [
+        {
+          "summary": "SMART App Success Card",
+          "indicator": "success",
+          "detail": "This is an example SMART App success card.",
+          "source": {
+            "label": "Static CDS Service Example",
+            "url": "https://example.com"
+          },
+          "links": [
+            {
+              "label": "SMART Example App",
+              "url": "https://smart.example.com/launch",
+              "type": "smart"
+            }
+          ]
+        }
+      ]
+     }
+
 ### Create a SMART App
 You may already have created a SMART app prior to this step, but just in case this is a reminder. The SMART app is launched from the link returned in your service. If you want to borrow a SMART app, check out the [app gallery](https://apps.smarthealthit.org/apps/pricing/open-source).
 
