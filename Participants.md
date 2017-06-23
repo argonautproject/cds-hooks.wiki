@@ -22,8 +22,8 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 | HSPC | Travis Cummings | travis@isalussolutions.com | [@travistcummings](https://github.com/travistcummings) | Yes | https://apps.hspconsortium.org/hspc-bilirubin-cdshooks |
 | Surescripts | Todd Anderson | todd.anderson@surescripts.com | [@tanders111](https://github.com/tanders111) | Yes | https://todd-smart-app.azurewebsites.net/cds-services|
 | Stanson Health | Rob Sax | robert.sax@stansonhealth.com | [@robs16](https://github.com/robs16) | Yes | No endpoint until Sept HL7 WGM Connectathon |
-| UpToDate Wolters Kluwer Health | Raj Muthukkannan | raj.muthukkannan@wolterskluwer.com | [@raj-wk](https://github.com/raj-wk) | Yes | |
-| UpToDate Wolters Kluwer Health | Mark Arratoon | mark.arratoon@wolterskluwer.com | [@wkarratoon](https://github.com/wkarratoon) | Yes | |
+| UpToDate Wolters Kluwer Health | Raj Muthukkannan | raj.muthukkannan@wolterskluwer.com | [@raj-wk](https://github.com/raj-wk) | Yes | Internal review |
+| UpToDate Wolters Kluwer Health | Mark Arratoon | mark.arratoon@wolterskluwer.com | [@wkarratoon](https://github.com/wkarratoon) | Yes | Internal review |
 | MedAppTech | Nikolai Schwertner | nikolai@medapptech.com | [@nschwertner](https://github.com/nschwertner) | Yes | http://cds2.medapptech.com |
 ### Other Interested Parties
 
