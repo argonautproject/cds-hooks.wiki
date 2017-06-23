@@ -99,8 +99,11 @@ Build out following sections:
 
 [review cds-hooks](http://cds-hooks.org/#calling-a-cds-service)
 ### Calls discovery endpoint 
-* Develop diagram
-* Discuss idea of a Business Analyst setting up prior, or real-time check
+The CDS discovery endpoint provides the list of services a CDS provider supports, and the hooks a service should be invoked on. An EHR may configure their system to support a set of hooks at a certain location in their users work flow, or build a dynamic capability to interact with a CDS Service provider within a work flow. For the best end-user experience, this guide recommends a business analyst configure which hooks an EHR will support. 
+
+Below is an example work flow where a business analyst accesses this list of available services by calling `GET https://example.com/cds-services` and then configures them in the system. 
+
+![business analyst configuration](https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/analyst-configuration.png)
 
 ### Invoke service on patient-view 
 * Isaac - what should we include here? //When patient chart is opened... 
