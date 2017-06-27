@@ -149,20 +149,19 @@ A non secured FHIR server is important to support testing with a CDS service. Wh
 ### Render card
 The CDS service will provide a response in the form a of a 'card'. Your EHR needs to be able to display the card.
 
-Example card JSON:
-Example card rendered:
+Example card JSON: ***Need to pick
+
+Example card rendered: ***Need to pick good Smart app example - looked at JNC 8 but wasn't certain
 
 ### Launch SMART app 
 
-For some CDS services the end step will just display the card. For the patient-view hook discussed here, we are focused on launching a SMART app. The CDS hooks guide places no additional constraints for launching a SMART app beyond those from [SMART on FHIR](http://docs.smarthealthit.org/authorization/). <--Kevin? Correct.
+For some CDS services the end step will just display the card. For the patient-view hook discussed here, we are focused on launching a SMART app. The CDS hooks guide places no additional constraints for launching a SMART app beyond those from [SMART on FHIR](http://docs.smarthealthit.org/authorization/). 
 
 ### Tested with external CDS service
 
 No development is complete without testing with a CDS service provider. Pick one from the [participants list](https://github.com/argonautproject/cds-hooks/wiki/Participants#cds-service-participants) and test away. When complete make sure to update the [testing matrix](https://github.com/argonautproject/cds-hooks/wiki/Readiness-and-Testing-Matrix).
 
-## patient-view hook
-
 # Glossary
-
+***determine if this is appropriate here...
 hook 
 decision
