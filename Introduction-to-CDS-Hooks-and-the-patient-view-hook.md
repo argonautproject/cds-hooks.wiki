@@ -87,7 +87,7 @@ After testing with the sandbox, you are ready to connect with an EHR service.
 
 ## Building an EHR Service
 Build out following sections:
-1. Calls discovery endpoint (Calling discovery endpoint - call infrequently and cache results.?)
+1. Calls discovery endpoint 
 1. Invoke service on patient-view 
 1. Support for FHIR resources on request (context or pre-fetch)
 1. Exposed non-secured FHIR server
@@ -105,12 +105,43 @@ Below is an example work flow where a business analyst accesses this list of ava
 
 ![business analyst configuration](https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/analyst-configuration.png)
 
-### Invoke service on patient-view 
-* Isaac - what should we include here? //When patient chart is opened... 
+### Invoke service on patient-view hook
+The patient-view hook is invoked when a patient chart is opened. It's one of the most basic since the logic doesn't have any prior workflow dependencies. The service called on the patient-view hook could be dependent on patient characteristics, for example: sex, problems in problems list, active medications, etc.
+(***question: any filter or restrictions when calling? couldn't an ehr build logic to call different... I wrote assuming yes)
 
-### Support for FHIR resources on request or pre-fetch
-* Define pre-fetch, and give example
-* Give examples on why to get additional information, include sample queries
+### Support for FHIR resources on request or prefetch
+Often a CDS service will require additional information from the EHR to perform the decision support logic, or determine the appropriate SMART app to return. Prefetch provides the EHR the capability to pass a resource when invoking a service. For example, with a patient resource included a service could do a geography search for potential environmental risk factors. Below is an example request invoked on patient-view with a patient included: (***fix server, not working for me)
+
+    {
+       "hookInstance" : "23f1a303-991f-4118-86c5-11d99a39222e",
+       "fhirServer" : "http://hooks.smarthealthit.org:9080",
+       "hook" : "patient-view",
+       "redirect" : "http://hooks2.smarthealthit.org/service-done.html",
+       "user" : "Practitioner/example",
+       "context" : [],
+       "patient" : "1288992",
+       "prefetch" : {
+          "patientToGreet" : {
+             "response" : {
+                "status" : "200 OK"
+             },
+             "resource" : {
+                "resourceType" : "Patient",
+                "gender" : "male",
+                "birthDate" : "1925-12-23",
+                "id" : "1288992",
+                "active" : true
+             }
+          }
+       }
+    }
+
+
+In some cases, additional information beyond what is included in the prefetch maybe required. The CDS service can request additional information using the FHIR REST APIs:
+
+`GET [base]/AllergyIntolerance?patient=[id]`
+
+It is recommended CDS Services follow the guidance in the [Argonaut Data Query Guide (DSTU2)](http://www.fhir.org/guides/argonaut/r2/) or [HL7 US Core (STU3)](http://hl7.org/fhir/us/core/index.html) implementation guides when retrieving additional resources. Each profile page within these implementation guides includes queries servers are required to support. 
 
 ### Exposed non-secured FHIR server
 A non secured FHIR server is important to support testing with the CDS service. When the CDS hooks service is moved to production the system is expected to follow the guidelines in  (insert link to security/authorization document)
