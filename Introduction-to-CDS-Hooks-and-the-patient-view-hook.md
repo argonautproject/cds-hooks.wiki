@@ -95,9 +95,8 @@ Build out following sections:
 1. Launch SMART app 
 1. Tested with external CDS service
 
-...will be a lot more work here on security. 
+...security work is [under development](https://github.com/cds-hooks/docs/wiki/Proposed-Security-Model). 
 
-[review cds-hooks](http://cds-hooks.org/#calling-a-cds-service)
 ### Calls discovery endpoint 
 The CDS discovery endpoint provides the list of services a CDS provider supports, and the hooks a service should be invoked on. An EHR may configure their system to support a set of hooks at a certain location in their users work flow, or build a dynamic capability to interact with a CDS Service provider within a work flow. For the best end-user experience, this guide recommends a business analyst configure which hooks an EHR will support. 
 
