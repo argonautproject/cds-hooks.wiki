@@ -104,6 +104,10 @@ Below is an example work flow where a business analyst accesses this list of ava
 
 ![business analyst configuration](https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/analyst-configuration.png)
 
+This image captures a business analyst reviewing services from one CDS provider. A business analyst may review services from multiple providers and configure appropriate services per user profiles.
+
+***Should service discovery include the intended persona/profile/user?
+
 ### Invoke service on patient-view hook
 The patient-view hook is invoked when a patient chart is opened. It's one of the most basic since the logic doesn't have any prior workflow dependencies. The service called on the patient-view hook could be dependent on patient characteristics, for example: sex, problems in problems list, active medications, etc.
 (***question: any filter or restrictions when calling? couldn't an ehr build logic to call different... I wrote assuming yes)
@@ -148,9 +152,11 @@ A non secured FHIR server is important to support testing with a CDS service. Wh
 ### Render card
 The CDS service will provide a response in the form a of a 'card'. Your EHR needs to be able to display the card.
 
-Example card JSON: ***Need to pick
+Example card JSON: 
 
-Example card rendered: ***Need to pick good Smart app example - looked at JNC 8 but wasn't certain
+![Card with SMART App linnk](https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/premier_SMART-App_Card.png)
+
+Example card rendered: ![Card with SMART App linnk](https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/premier_SMART-App_Card.png)
 
 ### Launch SMART app 
 
