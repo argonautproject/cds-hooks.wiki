@@ -26,11 +26,11 @@ This matrix tracks the steps an EHR platform must complete prior to testing with
 | T-System Inc. | X | X | X | X | X |  | X |
 
 ## Testing Matrix
-This matrix tracks which systems have tested the `patient-view` hook together:
+This matrix tracks which systems have tested the `patient-view` hook together (Hook success/SMART App Launch Success):
 
 | CDS Service/<br>EHR | Evinance | Lush Group | Premier Inc | HSPC |
 | --- | ---- | ----- | ------ | ---- |
-| [CDS Hooks sandbox](http://demo.cds-hooks.org/) | X | X | X | X | |
+| [CDS Hooks sandbox](http://demo.cds-hooks.org/) | Y/N | X | X | X | |
 | Allscripts | | | | | |
 | Athenahealth | | | | | |
 | Cerner | | | | | |
