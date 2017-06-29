@@ -154,7 +154,26 @@ The CDS service will provide a response in the form a of a 'card'. Your EHR need
 
 Example card JSON: 
 
-![Card with SMART App linnk](https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/premier_SMART-App_Card.png)
+    {
+      "cards": [
+        {
+          "summary": "Premier Inc:  Based on new culture information and facility antibiogram, the following anti-infectives has the highest likelihood (% susceptibility) of effectively treating the infections ",
+          "indicator": "info",
+          "detail": "<Table><tr><td><strong>Anti-infective Medications </strong><span style=\"color: #00ccff;\">(% Susceptable)</span></td></tr><TR><TD>Ampicillin-Sulbactam( 93%) </TD></TR><TR><TD>Levofloxacin( 88%) </TD></TR><TR><TD>Cefazolin(79%) </TD></TR><TR><TD>SMX-TMP(76%) </TD></TR><TR><TD>Gentamicin(73%) </TD></TR></Table>",
+          "source": {
+            "name": "Premier Inc",
+            "url": null
+          },
+          "links": [
+            {
+              "label": "Launch Premier TheraDoc for more details",
+              "url": "http://premiercdsapps-env.us-east-1.elasticbeanstalk.com/CDS_Hooks/antibiogramlink?hookinstance=9ae4bc55-2ccd-469b-b5cc-33e23d983998",
+              "type": "absolute"
+           }
+          ]
+        }
+      ]
+    }
 
 Example card rendered: ![Card with SMART App linnk](https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/premier_SMART-App_Card.png)
 
