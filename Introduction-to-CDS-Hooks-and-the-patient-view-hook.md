@@ -76,11 +76,11 @@ You may already have created a SMART app prior to this step, but just in case th
 The CDS hooks initiative provides a publicly available [sandbox](http://sandbox.cds-hooks.org/) to test your service. 
 
 Select the configure hooks:<br>
-<img src="https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/demo_configure_hooks.png" width="300">
+<img src="https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/demo_configure_hooks1.png" width="200">
 
 
 Delete the existing hooks, and then do a quick add with a reference to your CDS service:<br>
-<img src="https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/demo_quick_add.png" width="300">
+<img src="https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/demo_quick_add1.png" width="200">
 
 <!-- Kevin, have you tested the quick add? need to not have http://hooks.fhir.me:8082/-->
 After testing with the sandbox, you are ready to connect with an EHR service.
