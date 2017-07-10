@@ -18,7 +18,7 @@ The [Argonaut Project](http://argonautwiki.hl7.org/index.php?title=Main_Page) is
 A CDS service is an external service that responds to EHR requests through cards. There are several steps to setting up a CDS service: 
 1. Create an endpoint for discovery
 1. Develop a service
-1. Test service with a [sandbox](https://demo.cds-hooks.org)
+1. Test service with a [sandbox](http://sandbox.cds-hooks.org/)
 1. Create a SMART app (or [borrowed](https://apps.smarthealthit.org/apps/pricing/open-source))
 1. Test service + SMART app with an EHR
 
@@ -73,7 +73,7 @@ A CDS `patient-view` hook could return the following card:
 You may already have created a SMART app prior to this step, but just in case this is a reminder. The SMART app is launched from the link returned in your service. If you want to borrow a SMART app, check out the [app gallery](https://apps.smarthealthit.org/apps/pricing/open-source).
 
 ### Test service with a sandbox
-The CDS hooks initiative provides a publicly available [sandbox](https://demo.cds-hooks.org) to test your service. 
+The CDS hooks initiative provides a publicly available [sandbox](http://sandbox.cds-hooks.org/) to test your service. 
 
 Select the configure hooks:<br>
 <img src="https://github.com/argonautproject/cds-hooks/blob/master/meeting-notes/demo_configure_hooks.png" width="300">
