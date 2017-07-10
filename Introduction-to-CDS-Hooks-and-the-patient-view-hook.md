@@ -14,6 +14,8 @@ This tutorial will define each of the actors and provide details for implementin
 
 The [Argonaut Project](http://argonautwiki.hl7.org/index.php?title=Main_Page) is accelerating the adoption of open interoperability standards and selected CDS Hooks. The Argonauts will develop a detailed -->
 
+If you are interested in deploying an EHR service jump to [building an EHR service](https://github.com/argonautproject/cds-hooks/wiki/Introduction-to-CDS-Hooks-and-the-patient-view-hook#building-an-ehr-service).
+
 ## Building a CDS Service
 A CDS service is an external service that responds to EHR requests through cards. There are several steps to setting up a CDS service: 
 1. Create an endpoint for discovery
