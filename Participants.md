@@ -19,7 +19,7 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 | Lush Group |Nancy Lush |nancy.lush@lgisoftware.com | [@nlush](https://github.com/nlush) | | https://cds-hooks.azurewebsites.net |
 | Evinance | Travis Stenerson |travis.stenerson@evinance.com | [@travisstenerson](https://github.com/travisstenerson) | Yes| Targeting 6/29 |
 | Premier Inc | Kalyani Yerra | kalyani_yerra@premierinc.com | [@kalyaniyerra](https://github.com/kalyaniyerra) | Yes | http://premiercdsapps-env.us-east-1.elasticbeanstalk.com/CDS_Hooks/cds-services|
-| HSPC | Travis Cummings | travis@isalussolutions.com | [@travistcummings](https://github.com/travistcummings) | Yes | https://apps.hspconsortium.org/hspc-bilirubin-cdshooks |
+| HSPC | Travis Cummings | travis@isalussolutions.com | [@travistcummings](https://github.com/travistcummings) | Yes | https://bilirubin-cdshooks.hspconsortium.org/cds-services |
 | Surescripts | Todd Anderson | todd.anderson@surescripts.com | [@tanders111](https://github.com/tanders111) | Yes | https://todd-smart-app.azurewebsites.net/cds-services|
 | Stanson Health | Rob Sax | robert.sax@stansonhealth.com | [@robs16](https://github.com/robs16) | Yes | No endpoint until Sept HL7 WGM Connectathon |
 | UpToDate Wolters Kluwer Health | Raj Muthukkannan | raj.muthukkannan@wolterskluwer.com | [@raj-wk](https://github.com/raj-wk) | Yes | Internal review |
