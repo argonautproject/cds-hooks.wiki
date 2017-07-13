@@ -34,6 +34,6 @@ This matrix tracks which systems have tested the `patient-view` hook together (D
 | Allscripts | | | | | | | | |
 | Athenahealth | | | | | | | | |
 | Cerner | | | | | | | | |
-| Epic | | | | | | | | |
+| Epic | | | Y/Y | | | | | |
 | Sequoia | | | | | | | | |
 | T-System Inc. | | | X | X |  | | | |
