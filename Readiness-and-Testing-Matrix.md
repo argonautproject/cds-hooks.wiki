@@ -11,7 +11,7 @@ This matrix tracks the steps a CDS Service must complete prior to testing with a
 | HSPC | X | X | | | | 
 | SureScripts |X |X |X |X |X | 
 | Stanson Health | | | | | | 
-| UpToDate WK | | | | | | 
+| UpToDate WK |X | |X |X |X | 
 
 ## EHR Service Readiness
 This matrix tracks the steps an EHR platform must complete prior to testing with a CDS service provider:
@@ -28,9 +28,9 @@ This matrix tracks the steps an EHR platform must complete prior to testing with
 ## Testing Matrix
 This matrix tracks which systems have tested the `patient-view` hook together (Displays in EHR/SMART App Launch Success/Comments):
 
-| CDS Service/<br>EHR | Evinance | Lush Group | Premier Inc | HSPC | SureScripts | Stanson Health | MedAppTech |
-| --- | ---- | ----- | ------ | ---- | ----- | ------ | ---- |
-| [CDS Hooks sandbox](http://demo.cds-hooks.org/) | Y/N/Launch not working | Y/Y/ | Y/Y | X | | | | |
+| CDS Service/<br>EHR | Evinance | Lush Group | Premier Inc | HSPC | SureScripts | Stanson Health | MedAppTech |UpToDate WK
+| --- | ---- | ----- | ------ | ---- | ----- | ------ | ---- | ---- |
+| [CDS Hooks sandbox](http://demo.cds-hooks.org/) | Y/N/Launch not working | Y/Y/ | Y/Y | X | | | | Y/N |
 | Allscripts | | | | | | | | |
 | Athenahealth | | | | | | | | |
 | Cerner | | | | | | | | |
