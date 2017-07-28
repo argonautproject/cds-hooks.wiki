@@ -33,7 +33,7 @@ This matrix tracks which systems have tested the `patient-view` hook together (D
 | [CDS Hooks sandbox](http://demo.cds-hooks.org/) | Y/N/Launch not working | Y/Y/ | Y/Y | X | | | | Y/N |
 | Allscripts | | | | | | | | |
 | Athenahealth | | | | | | | | |
-| Cerner | | | | | | | | |
+| Cerner | Y/Y | Y/N | Y/Y | Y/Y | Y/Y | | Y/Y | Y/Y |
 | Epic | | | Y/Y | | Y/Y | | | |
 | Sequoia | | | | | | | | |
 | T-System Inc. | | Y/Y | Y/Y/App launched via absolute link | Y/N | Y/N | | | |
