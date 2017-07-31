@@ -28,7 +28,7 @@ This matrix tracks the steps an EHR platform must complete prior to testing with
 ## Testing Matrix
 This matrix tracks which systems have tested the `patient-view` hook together (Displays in EHR/SMART App Launch Success/Comments):
 
-| CDS Service/<br>EHR | Evinance | Lush Group | Premier Inc | HSPC | SureScripts | Stanson Health | MedAppTech |UpToDate WK
+| CDS Service/<br>EHR | Evinance | Lush Group | Premier Inc | HSPC | Surescripts | Stanson Health | MedAppTech |UpToDate WK
 | --- | ---- | ----- | ------ | ---- | ----- | ------ | ---- | ---- |
 | [CDS Hooks sandbox](http://demo.cds-hooks.org/) | Y/N/Launch not working | Y/Y/ | Y/Y | X | | | | Y/N |
 | Allscripts | | | | | | | | |
