@@ -34,6 +34,6 @@ This matrix tracks which systems have tested the `patient-view` hook together (D
 | Allscripts | | | | | | | | |
 | Athenahealth | | | | | | | | |
 | Cerner | Y/Y | Y/N | Y/Y | Y/Y | Y/Y | | Y/Y | Y/Y |
-| Epic | | Y/N | Y/Y | | Y/Y | | | |
+| Epic | | Y/N | Y/Y |Y/N/SMART app doesn't permit iframe embedding. | Y/Y | | | |
 | Sequoia | | | | | | | | |
 | T-System Inc. | | Y/Y | Y/Y/App launched via absolute link | Y/N | Y/N/App requires DSTU2 so it doesn't launch with our STU3 server. | | | |
