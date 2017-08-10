@@ -30,10 +30,10 @@ This matrix tracks which systems have tested the `patient-view` hook together (D
 
 | CDS Service/<br>EHR | Evinance | Lush Group | Premier Inc | HSPC | Surescripts | Stanson Health | MedAppTech |UpToDate WK
 | --- | ---- | ----- | ------ | ---- | ----- | ------ | ---- | ---- |
-| [CDS Hooks sandbox](http://demo.cds-hooks.org/) | Y/N/Launch not working | Y/N | Y/N | Y/N | | | | Y/N |
+| [CDS Hooks sandbox](http://demo.cds-hooks.org/) | Y/N/Launch not working | Y/Y/ | Y/Y | X | | | | Y/N |
 | Allscripts | | | | | | | | |
 | Athenahealth | | | | | | | | |
 | Cerner | N/N | Y/N | Y/Y | Y/Y | Y/Y | | Y/Y | Y/Y |
 | Epic | N/N/No endpoint. | Y/N | Y/Y |Y/N | Y/Y | N/N/No endpoint. | Y/N | Y/N/SMART app launch in progress, needs client id |
 | Sequoia | | | | | | | | |
-| T-System Inc. | | Y/Y | Y/Y | Y/Y | Y/N/App requires DSTU2 so it doesn't launch with our STU3 server. | | Y/N/SMART authorization issue | Y/N |
+| T-System Inc. | | Y/N/Absolute link app launch | Y/Y | Y/Y | Y/N/App requires DSTU2 so it doesn't launch with our STU3 server. | | Y/N/SMART authorization issue | Y/N |
