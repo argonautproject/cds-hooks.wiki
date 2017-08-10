@@ -30,7 +30,7 @@ This matrix tracks which systems have tested the `patient-view` hook together (D
 
 | CDS Service/<br>EHR | Evinance | Lush Group | Premier Inc | HSPC | Surescripts | Stanson Health | MedAppTech |UpToDate WK
 | --- | ---- | ----- | ------ | ---- | ----- | ------ | ---- | ---- |
-| [CDS Hooks sandbox](http://demo.cds-hooks.org/) | Y/N/Launch not working | Y/Y/ | Y/Y | X | | | | Y/N |
+| [CDS Hooks sandbox](http://demo.cds-hooks.org/) | Y/N/Launch not working | Y/N | Y/N | Y/N | | | | Y/N |
 | Allscripts | | | | | | | | |
 | Athenahealth | | | | | | | | |
 | Cerner | N/N | Y/N | Y/Y | Y/Y | Y/Y | | Y/Y | Y/Y |
