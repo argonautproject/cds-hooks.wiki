@@ -36,4 +36,4 @@ This matrix tracks which systems have tested the `patient-view` hook together (D
 | Cerner | Y/Y | Y/N | Y/Y | Y/Y | Y/Y | | Y/Y | Y/Y |
 | Epic | N/N/No endpoint. | Y/N | Y/Y |Y/N | Y/Y | N/N/No endpoint. | | |
 | Sequoia | | | | | | | | |
-| T-System Inc. | | Y/Y | Y/Y | Y/Y | Y/N/App requires DSTU2 so it doesn't launch with our STU3 server. | | | |
+| T-System Inc. | | Y/Y | Y/Y | Y/Y | Y/N/App requires DSTU2 so it doesn't launch with our STU3 server. | | Y/N/SMART authorization issue | Y/N |
