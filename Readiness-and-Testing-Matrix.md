@@ -34,6 +34,6 @@ This matrix tracks which systems have tested the `patient-view` hook together (D
 | Allscripts | | | | | | | | |
 | Athenahealth | | | | | | | | |
 | Cerner | N/N | Y/N | Y/Y | Y/Y | Y/Y | Y/Y | Y/Y | Y/Y |
-| Epic | N/N/No endpoint. | Y/N | Y/Y |Y/N | Y/Y | N/N/No endpoint. | Y/N | Y/N/SMART app launch in progress, needs client id |
+| Epic | N/N/No endpoint. | Y/N | Y/Y |Y/N | Y/Y | N/N/No endpoint. | Y/Y | Y/N/SMART app launch in progress, needs client id |
 | Sequoia | | | | | | | | |
 | T-System Inc. | | Y/N/Absolute link app launch | Y/Y | Y/Y | Y/N/App requires DSTU2 so it doesn't launch with our STU3 server. | | Y/N/SMART authorization issue | Y/N |
