@@ -10,7 +10,7 @@ This matrix tracks the steps a CDS Service must complete prior to testing with a
 | Premier Inc | X | X | X | X | Created| X | 
 | HSPC | X | X | | | | 
 | Surescripts |X |X |X |X |X | 
-| Stanson Health |X |X |X |X |X | 
+| Stanson Health |X |X |X |X |X | X |
 | UpToDate WK |X | |X |X |X | 
 
 ## EHR Service Readiness
@@ -30,7 +30,7 @@ This matrix tracks which systems have tested the `patient-view` hook together (D
 
 | CDS Service/<br>EHR | Evinance | Lush Group | Premier Inc | HSPC | Surescripts | Stanson Health | MedAppTech |UpToDate WK
 | --- | ---- | ----- | ------ | ---- | ----- | ------ | ---- | ---- |
-| [CDS Hooks sandbox](http://demo.cds-hooks.org/) | Y/N/Launch not working | Y/Y/ | Y/Y | X | | | | Y/N |
+| [CDS Hooks sandbox](http://demo.cds-hooks.org/) | Y/N/Launch not working | Y/Y/ | Y/Y | X | | Y/Y | | Y/N |
 | Allscripts | | | | | | | | |
 | Athenahealth | | | | | | | | |
 | Cerner | N/N | Y/N | Y/Y | Y/Y | Y/Y | Y/Y | Y/Y | Y/Y |
