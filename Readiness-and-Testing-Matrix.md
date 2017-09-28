@@ -16,14 +16,14 @@ This matrix tracks the steps a CDS Service must complete prior to testing with a
 ## EHR Service Readiness
 This matrix tracks the steps an EHR platform must complete prior to testing with a CDS service provider:
 
-| Steps/<br>EHR platform | Calls discovery endpoint | Invoke service on patient-view  | Support for FHIR resources on request | Exposed non-secured FHIR server | Render card | Launch SMART app | Tested with external CDS service |
-| --- | ---- |  ---- |  ---- | ---- | ---- | ---- | ---- |
-| Allscripts | X | | X | | X | X | | 
-| Athenahealth | X | X | X | X | | | |
-| Cerner | X | X | X | X | X | X | X |
-| Epic prototype | |X |X |X |X |X |X 
-| T-System Inc. | X | X | X | X | X | X | X |
-<!-- | Sequoia | | | | | | |  -->
+| Steps/<br>EHR platform | Calls discovery endpoint | Invoke service on patient-view  | Support for FHIR resources on request | Exposed non-secured FHIR server | Render card | Launch SMART app | Tested with external CDS service | Sends access_token | Authenticates to CDS Service |
+| --- | ---- |  ---- |  ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| Allscripts | X | | X | | X | X | | | |
+| Athenahealth | X | X | X | X | | | | | |
+| Cerner | X | X | X | X | X | X | X | | |
+| Epic prototype | |X |X |X |X |X |X | |
+| T-System Inc. | X | X | X | X | X | X | X | | |
+<!-- | Sequoia | | | | | | | | | -->
 
 ## Testing Matrix
 This matrix tracks which systems have tested the `patient-view` hook together (Displays in EHR/SMART App Launch Success/Comments):
