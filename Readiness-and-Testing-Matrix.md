@@ -3,15 +3,15 @@ This wiki page tracks the status of the Argonaut CDS hooks participants. Steps a
 ## CDS Service Readiness
 This matrix tracks the steps a CDS Service must complete prior to testing with an EHR service provider:
 
-| Steps/<br>CDS Service | Discovery created | Discovery published in wiki | Service created | Service tested with [sandbox](https://demo.cds-hooks.org/) | SMART app created <br> (or [borrowed](https://apps.smarthealthit.org/apps/pricing/open-source)) | Service + SMART app tested with an EHR |
-| --- | ---- |  ---- |  ---- | ---- | ---- | ---- |
-| Evinance | X | | | | | 
-| Lush Group  | X  | X  | X | X | X | X | 
-| Premier Inc | X | X | X | X | Created| X | 
-| HSPC | X | X | | | | 
-| Surescripts |X |X |X |X |X | 
-| Stanson Health |X |X |X |X |X | X |
-| UpToDate WK |X | |X |X |X | 
+| Steps/<br>CDS Service | Discovery created | Discovery published in wiki | Service created | Service tested with [sandbox](https://demo.cds-hooks.org/) | SMART app created <br> (or [borrowed](https://apps.smarthealthit.org/apps/pricing/open-source)) | Service + SMART app tested with an EHR | Can use access_token | Accepts JWT authentication |
+| --- | ---- |  ---- |  ---- | ---- | ---- | ---- | ---- | ---- |
+| Evinance | X | | | | | | |
+| Lush Group  | X  | X  | X | X | X | X | | |
+| Premier Inc | X | X | X | X | Created| X | | |
+| HSPC | X | X | | | | | |
+| Surescripts |X |X |X |X |X | | |
+| Stanson Health |X |X |X |X |X | X || |
+| UpToDate WK |X | |X |X |X | | |
 
 ## EHR Service Readiness
 This matrix tracks the steps an EHR platform must complete prior to testing with a CDS service provider:
