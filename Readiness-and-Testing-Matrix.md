@@ -11,7 +11,7 @@ This matrix tracks the steps a CDS Service must complete prior to testing with a
 | HSPC | X | X | | | | | |
 | Surescripts |X |X |X |X |X |X |X |
 | Stanson Health |X |X |X |X |X | X | X | X |
-| UpToDate WK |X | |X |X |X | | |
+| UpToDate WK | X | | X | X | X | X | X |
 
 ## EHR Service Readiness
 This matrix tracks the steps an EHR platform must complete prior to testing with a CDS service provider:
