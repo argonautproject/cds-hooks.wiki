@@ -7,7 +7,7 @@ This matrix tracks the steps a CDS Service must complete prior to testing with a
 | --- | ---- |  ---- |  ---- | ---- | ---- | ---- | ---- | ---- |
 | Evinance | X | | | | | | |
 | Lush Group  | X  | X  | X | X | X | X | | |
-| Premier Inc | X | X | X | X | Created| X | | |
+| Premier Inc | X | X | X | X | Created| X |X | X|
 | HSPC | X | X | | | | | |
 | Surescripts |X |X |X |X |X | | |
 | Stanson Health |X |X |X |X |X | X | X | X |
