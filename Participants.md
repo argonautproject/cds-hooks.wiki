@@ -37,3 +37,4 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 | River Rock / Argonaut | Brett Marquard | brett@riverrockassociates.com | [@brettmarquard](https://github.com/brettmarquard) | Yes | Broad scale deployment of CDS Hooks |
 | MedAppTech | Nikolai Schwertner | nikolai@medapptech.com | [@nschwertner](https://github.com/nschwertner) | Yes | CDS Hooks Design |
 | UCSF | Fel Bautista | felicisimo.bautista@ucsf.edu | n/a | Yes | CDS Hooks Design |
+| University of Utah | Guilherme Del Fiol | guilherme.delfiol@utah.edu |  |  | CDS services, OpenInfobutton |
