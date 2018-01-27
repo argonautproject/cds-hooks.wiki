@@ -24,7 +24,7 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 | Stanson Health | Rob Sax | robert.sax@stansonhealth.com | [@robs16](https://github.com/robs16) | Yes | https://staging1-api.stansonhealth.com/07A83F99-BD4A-4DD0-B77C-E59E422F18CB/cds-services |
 | UpToDate Wolters Kluwer Health | Raj Muthukkannan | raj.muthukkannan@wolterskluwer.com | [@raj-wk](https://github.com/raj-wk) | Yes | https://prototypes.utdlab.com/argonaut/cds-services |
 | UpToDate Wolters Kluwer Health | Mark Arratoon | mark.arratoon@wolterskluwer.com | [@wkarratoon](https://github.com/wkarratoon) | Yes | Internal review |
-| MedAppTech | Nikolai Schwertner | nikolai@medapptech.com | [@nschwertner](https://github.com/nschwertner) | Yes | http://cds2.medapptech.com |
+| Interopion | Nikolai Schwertner | nikolai@interopion.com | [@nschwertner](https://github.com/nschwertner) | Yes | http://cds2.interopion.com |
 ### Other Interested Parties
 
 | Organization | Name | Email | Github | Zulip | Reason for interest |
